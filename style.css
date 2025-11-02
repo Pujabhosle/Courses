@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#mainwrapper {
+  background-image: url("./images/background.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  padding-top: 84px; /* reserve space for fixed header */
+}
+
+
+#header {
+  position: fixed;
+  
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: rgb(240, 238, 238);
+}
+
+.navbar .nav-link:hover {
+  color: #d4511e !important;
+}
+
+.icon i:hover {
+  color: #d4511e;
+}
+
+.navbar-brand img {
+  width: 130px;
+  height: auto;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.heading h5 {
+  color:#ff5a00;
+}
+
+.heading button {
+  color: #f5f1f0;
+  background-color: #d4511e;
+}
+
+.heading h5{
+  padding-top: 100px;
+}
+
+.cardall .card-body {
+  background-color: #0f1a33;;
+  color: #f5f1f0;
+}
+
+.card1 {
+  border: none !important;
+}
+
+.heading1 h5 {
+  color: #ff5900e3;
+}
+
+.over {
+  margin-top: 90px;
+}
+
+.card:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 40%; 
+  background: linear-gradient(to top, rgba(22, 22, 22, 0.849), rgba(212, 208, 208, 0.055));
+  z-index: 1;
+}
+
+.card {
+  border: none !important;
+}
+
+.card:hover .card-text {
+  color:#ff5a00 !important;
+}
+
+/* button */
+.btn{
+  background-color:#ff5a00;
+  color: #f5f1f0;
+}
+
+.btn:hover{
+  color: #f5f1f0;
+  background-color: black;
+
+}
+
+/* card */
+.course-card {
+  background: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img-wrap {
+  position: relative;
+}
+
+/* .card-img-wrap img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+} */
+
+.price-tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff5a00;
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.rating {
+  color:#ff5a00;
+  font-size: 15px;
+}
+
+.course-title {
+  color: #0d0d0d;
+  line-height: 1.4;
+}
+
+.cicon i{
+  color: #ff5a00;
+}
+
+.promo-section {
+  background: rgba(0, 0, 0, 0.7); /* dark overlay like reference */
+  height: 100%;
+  min-height: 400px;
+}
+
+.object-cover {
+  object-fit: cover;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(7, 1, 39, 0.65); 
+  z-index: 1;
+ 
+}
+
+.accordion-item button:hover{
+  color: #faf9f8;
+  background-color: #ff5a00;
+
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #000; /* black */
+}
+
+.cardalll .card-body {
+  background-color: #201d2e;
+  color: #f5f1f0;
+}
+
+.card3 {
+  border: none !important;
+}
+
+.testimonial-section{
+  background-image:  url("./images/background.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;;
+}
+
+.newsletter-box {
+  background: #0f1a33; 
+  border-radius: 5px;
+}
+
+.newsletter-icon {
+  width: 43px;
+  height: auto;
+}
+
+.subscribe-btn {
+  background: #ff4b1f; 
+ }
+
+ .con{
+  background-color:black;
+  color: #f5f1f0;
+}
+
+.list-unstyled li i{
+  color: #ff5a00;
+}
+
+.square li::marker {
+  color: #ff5a00;
+}
+
+
+/* ...............pages................. */
+#mainwrapperr {
+  background-image: url("./images/blog-single.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  padding-top: 84px; 
+}
+
+
+/* ...............courses................. */
+#mainwrapperrr {
+  background-image: url("./images/c10.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  padding-top: 84px; 
+}
+
+.course i{
+  color: #ff5a00;
+}
+
+/* ...............Blog................. */
+#mainwrapperrrr {
+  background-image: url("./images/b.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  padding-top: 84px; 
+}
+
+.blog i{
+  color: #ff5a00;
+}
+
+.fw-semibold{
+  color: #ff5a00;
+}
+
+
+
+
+
+
+
+
+
+
+
+
